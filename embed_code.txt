@@ -1,0 +1,9 @@
+Video URL:
+https://newplankton2.github.io/player/?list=https://raw.githubusercontent.com/newplankton2/997e0ece9f843ed0/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://newplankton2.github.io/player/?list=https://raw.githubusercontent.com/newplankton2/997e0ece9f843ed0/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/c2646e2dc6fec469a5d472584874863b.ass
+  - eng (SDH): https://user-images.lasyhost.tech/subtitles/f49a85a647c3bf36e27da9263edf5d1b.ass
